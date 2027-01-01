@@ -1,0 +1,22 @@
+{
+  "java.autobuild.enabled": true,
+  "java.jdt.ls.java.home": "D:\\oracleJdk-27",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-27",
+      "path": "D:\\oracleJdk-27",
+      "default": true
+    }
+  ],
+  "java.project.sourcePaths": [
+    ".",
+    "warmup",
+    "Binary_Search",
+    "Bubble_Sort",
+    "Cyclic_Sort",
+    "first_java_program",
+    "Insertion_Sort",
+    "Selection_Sort"
+  ],
+  "java.project.outputPath": "bin"
+}
